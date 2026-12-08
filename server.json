@@ -3,7 +3,7 @@
   "name": "io.skillland/skillland",
   "title": "Skillland",
   "description": "Check SKILL.md agent skills against the spec and vendor docs, and search a scored skill index.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://skillland.io/tools/mcp",
   "repository": {
     "url": "https://github.com/skillland-io/mcp",
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "@skillland/mcp",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "transport": { "type": "stdio" }
     }
   ]

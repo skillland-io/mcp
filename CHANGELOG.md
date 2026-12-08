@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (2026-12-08)
+
+- First release published from GitHub Actions with npm trusted publishing, so the package carries a provenance statement that links it to this repo's source and build.
+
 ## 1.1.0 (2026-12-08)
 
 First release as a package. The same server has run at https://skillland.io/mcp since December 1, 2026 (version 1.0.0 there).

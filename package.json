@@ -1,6 +1,6 @@
 {
   "name": "@skillland/mcp",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "MCP server for agent skills: validate a SKILL.md, explain validator rules with their official sources, and search a scored index of popular skills for Claude Code, Codex and Cursor.",
   "keywords": [
     "mcp",
