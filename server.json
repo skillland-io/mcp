@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.skillland/skillland",
+  "title": "Skillland",
+  "description": "Check SKILL.md agent skills against the spec and vendor docs, and search a scored skill index.",
+  "version": "1.1.0",
+  "websiteUrl": "https://skillland.io/tools/mcp",
+  "repository": {
+    "url": "https://github.com/skillland-io/mcp",
+    "source": "github"
+  },
+  "icons": [
+    { "src": "https://skillland.io/icon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://skillland.io/mcp" }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@skillland/mcp",
+      "version": "1.1.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
