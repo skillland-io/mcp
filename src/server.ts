@@ -9,7 +9,7 @@ import type { SkillServerOptions } from "./types.js";
 
 export const SERVER_NAME = "skillland";
 /** Kept in step with package.json by a test. */
-export const SERVER_VERSION = "1.1.0";
+export const SERVER_VERSION = "1.1.1";
 
 /** Every tool only reads: it changes nothing on Skillland's side or the user's. */
 const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } as const;
