@@ -140,6 +140,13 @@ npm run check   # typecheck, tests, build
 
 A release is a merged PR that bumps `version` in `package.json` (and `SERVER_VERSION` in `src/server.ts`, which a test keeps in step). The publish workflow then publishes to npm with trusted publishing and tags the release.
 
+## Related
+
+- [skill-validator](https://github.com/skillland-io/skill-validator): the rules and scoring this server runs, published as [`@skillland/validator`](https://www.npmjs.com/package/@skillland/validator).
+- [skills](https://github.com/skillland-io/skills): agent skills that validate, fix and build a `SKILL.md` with the same validator.
+- [check-action](https://github.com/skillland-io/check-action): the same checks as a GitHub Action on every push and pull request.
+- [skillland.io/skills](https://skillland.io/skills): the most installed public skills, each with its score and report.
+
 ## License
 
 MIT
