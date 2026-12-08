@@ -4,6 +4,7 @@
 [![CI](https://github.com/skillland-io/mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/skillland-io/mcp/actions/workflows/ci.yml)
 [![npm downloads](https://img.shields.io/npm/dm/@skillland/mcp)](https://www.npmjs.com/package/@skillland/mcp)
 [![license](https://img.shields.io/npm/l/@skillland/mcp)](https://github.com/skillland-io/mcp/blob/main/LICENSE)
+[![Glama score](https://glama.ai/mcp/servers/skillland-io/mcp/badges/score.svg)](https://glama.ai/mcp/servers/skillland-io/mcp)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.skillland%2Fskillland-4ade80)](https://registry.modelcontextprotocol.io/v0/servers?search=io.skillland/skillland)
 
 ![Claude Code calls validate_skill: the Skillland report for a SKILL.md with a score, area grades and findings, next to the three tools](https://raw.githubusercontent.com/skillland-io/mcp/main/.github/preview.png)
@@ -12,9 +13,7 @@ An MCP server for agent skills (`SKILL.md` folders) in Claude Code, Codex, Curso
 
 This is the code behind the hosted server at `https://skillland.io/mcp`. Docs: [skillland.io/tools/mcp](https://skillland.io/tools/mcp).
 
-Listed in the official [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.skillland/skillland) as `io.skillland/skillland` and on [Glama](https://glama.ai/mcp/connectors/io.skillland/skillland):
-
-<a href="https://glama.ai/mcp/connectors/io.skillland/skillland"><img src="https://glama.ai/mcp/connectors/io.skillland/skillland/badges/score.svg" alt="Skillland MCP server on Glama" height="20"></a>
+Listed in the official [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.skillland/skillland) as `io.skillland/skillland`, and on Glama as a [server](https://glama.ai/mcp/servers/skillland-io/mcp) and a [hosted connector](https://glama.ai/mcp/connectors/io.skillland/skillland).
 
 ## Tools
 
