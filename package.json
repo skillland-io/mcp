@@ -1,7 +1,7 @@
 {
   "name": "@skillland/mcp",
   "version": "1.1.1",
-  "description": "MCP server for agent skills: validate a SKILL.md, explain validator rules with their official sources, and search a scored index of popular skills for Claude Code, Codex and Cursor.",
+  "description": "MCP server for agent skills: validate a SKILL.md, explain validator rules with their official sources, and search a scored index of popular skills for Claude Code, Codex and Grok Build.",
   "keywords": [
     "mcp",
     "mcp-server",
@@ -10,7 +10,8 @@
     "skill.md",
     "claude-code",
     "codex",
-    "cursor"
+    "cursor",
+    "grok-build"
   ],
   "homepage": "https://skillland.io/tools/mcp",
   "repository": {

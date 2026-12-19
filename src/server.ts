@@ -56,7 +56,7 @@ export function createSkillServer(options: SkillServerOptions): McpServer {
   const server = new McpServer(
     { name: SERVER_NAME, title: "Skillland", version: SERVER_VERSION, websiteUrl: `${siteUrl}/tools/mcp` },
     {
-      instructions: `Skillland checks agent skills (SKILL.md files for Claude Code, Codex and Cursor) with the open @skillland/validator${indexed}. Use validate_skill on a SKILL.md the user is writing, explain_rule for any rule id in a report, and search_skills to find indexed skills and their grades. Grades measure structure against the Agent Skills specification and vendor docs, not whether a skill works.`,
+      instructions: `Skillland checks agent skills (SKILL.md files for Claude Code, Codex and Grok Build) with the open @skillland/validator${indexed}. Use validate_skill on a SKILL.md the user is writing, explain_rule for any rule id in a report, and search_skills to find indexed skills and their grades. Grades measure structure against the Agent Skills specification and vendor docs, not whether a skill works.`,
     },
   );
 
@@ -64,7 +64,7 @@ export function createSkillServer(options: SkillServerOptions): McpServer {
     "validate_skill",
     {
       title: "Validate a SKILL.md",
-      description: `Check an agent skill's SKILL.md against the ${RULES.length} Skillland validator rules (Agent Skills specification, Claude Code, Codex and Cursor docs). Returns a 0-100 score, a grade for each area (Specification, Description, Structure and content, Security) and every finding with its fix and a link to the rule. Use when the user writes, edits or reviews a skill, or asks why a skill doesn't trigger. Pass the other files of the skill folder to also run the folder checks (broken links, scripts, hidden instructions in bundled files).`,
+      description: `Check an agent skill's SKILL.md against the ${RULES.length} Skillland validator rules (Agent Skills specification, Claude Code, Codex and Grok Build docs). Returns a 0-100 score, a grade for each area (Specification, Description, Structure and content, Security) and every finding with its fix and a link to the rule. Use when the user writes, edits or reviews a skill, or asks why a skill doesn't trigger. Pass the other files of the skill folder to also run the folder checks (broken links, scripts, hidden instructions in bundled files).`,
       inputSchema: {
         skill_md: z.string().min(1).max(MAX_FILE_CHARS).describe("The full text of SKILL.md, frontmatter included."),
         folder_name: z.string().max(200).optional().describe("Name of the folder that holds SKILL.md. Checked against the `name` field."),
@@ -117,7 +117,7 @@ export function createSkillServer(options: SkillServerOptions): McpServer {
     {
       title: "Search the skill index",
       description:
-        "Search Skillland's index of popular agent skills for Claude Code, Codex and Cursor. Each result has the skill's score and grade, category, install count, the rules it fails and links to its Skillland report and source. Use when the user looks for a skill for a task or wants to compare skills or see how a known skill scores.",
+        "Search Skillland's index of popular agent skills for Claude Code, Codex and Grok Build. Each result has the skill's score and grade, category, install count, the rules it fails and links to its Skillland report and source. Use when the user looks for a skill for a task or wants to compare skills or see how a known skill scores.",
       inputSchema: {
         query: z.string().max(200).optional().describe("Words to match in the skill's name, repo or description, or an exact owner/repo/skill id. Leave empty to browse."),
         category: category.optional(),
