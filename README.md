@@ -9,7 +9,7 @@
 
 ![Claude Code calls validate_skill: the Skillland report for a SKILL.md with a score, area grades and findings, next to the three tools](https://raw.githubusercontent.com/skillland-io/mcp/main/.github/preview.png)
 
-An MCP server for agent skills (`SKILL.md` folders) in Claude Code, Codex, Cursor and any agent that follows the [Agent Skills specification](https://agentskills.io/specification). It checks a skill with the open [`@skillland/validator`](https://github.com/skillland-io/skill-validator), explains each rule with the official sources it quotes, and searches [Skillland](https://skillland.io)'s scored index of popular skills.
+An MCP server for agent skills (`SKILL.md` folders) in Claude Code, Codex, Grok Build (formerly Cursor) and any agent that follows the [Agent Skills specification](https://agentskills.io/specification). It checks a skill with the open [`@skillland/validator`](https://github.com/skillland-io/skill-validator), explains each rule with the official sources it quotes, and searches [Skillland](https://skillland.io)'s scored index of popular skills.
 
 This is the code behind the hosted server at `https://skillland.io/mcp`. Docs: [skillland.io/tools/mcp](https://skillland.io/tools/mcp).
 
@@ -41,7 +41,7 @@ Nothing to install. The hosted server has the full written explanation for every
 claude mcp add --transport http skillland https://skillland.io/mcp
 ```
 
-**Cursor** (`.cursor/mcp.json` in the project, or `~/.cursor/mcp.json`)
+**Grok Build** (formerly Cursor: `.cursor/mcp.json` in the project, or `~/.cursor/mcp.json`)
 
 ```json
 {
@@ -70,7 +70,7 @@ The same tools over stdio. `validate_skill` and `explain_rule` run on your machi
 claude mcp add skillland -- npx -y @skillland/mcp
 ```
 
-**Cursor**
+**Grok Build**
 
 ```json
 {
@@ -128,7 +128,7 @@ export const { POST, GET, DELETE, OPTIONS } = createHttpHandlers({
 
 ## What the grades mean
 
-Grades measure a skill's structure against the Agent Skills specification and the Claude Code, Codex and Cursor docs. They don't say whether a skill does its job. Every rule and the scoring formula are public at [skillland.io/validate/rules](https://skillland.io/validate/rules).
+Grades measure a skill's structure against the Agent Skills specification and the Claude Code, Codex and Grok Build docs. They don't say whether a skill does its job. Every rule and the scoring formula are public at [skillland.io/validate/rules](https://skillland.io/validate/rules).
 
 ## Development
 
