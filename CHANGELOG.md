@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0 (2026-12-19)
+
+- Uses `@skillland/validator` 0.12.0 (64 rules, new `misspelled-field`). `validate_skill` and `explain_rule` follow its rule changes.
+- Cursor is now Grok Build in tool descriptions and the README. Grok Build still reads `.cursor/mcp.json`.
+
 ## 1.1.1 (2026-12-08)
 
 - First release published from GitHub Actions with npm trusted publishing, so the package carries a provenance statement that links it to this repo's source and build.
